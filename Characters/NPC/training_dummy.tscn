@@ -30,3 +30,5 @@ shape = SubResource("CapsuleShape3D_yb3ki")
 
 [node name="ImpactAudio" type="AudioStreamPlayer3D" parent="." unique_id=127497768]
 stream = ExtResource("2_gu8mp")
+volume_db = -9.412
+max_db = 1.0
